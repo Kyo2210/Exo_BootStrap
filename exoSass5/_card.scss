@@ -1,0 +1,36 @@
+@use "variable" as v;
+
+// section {
+//     display: flex;
+//     justify-content: center;
+//     align-items: center;
+// }
+
+article {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10%;
+    background-color: v.$tertiary-color;
+    width: 300px;
+
+    h2 {
+        padding: 0px 20px 0px 20px;
+        color: v.$title-color;
+    }
+
+    p {
+        text-align: justify;
+        padding: 0px 20px 0px 20px;
+        color: v.$primary-color;
+    }
+
+    h6 {
+        align-self: flex-end;
+        padding: 0px 20px 0px 20px;
+        color: v.$secondary-color;
+    }
+
+
+}
