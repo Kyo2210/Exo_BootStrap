@@ -1,0 +1,4 @@
+@use 'variable';
+footer {
+    background-color: variable.$tertiary-color;
+}
