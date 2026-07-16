@@ -13,6 +13,7 @@ article {
     width: 300px;
 
     h2 {
+        margin: 15px;
         padding: 0px 20px 0px 20px;
         color: v.$title-color;
     }
@@ -21,6 +22,8 @@ article {
         text-align: justify;
         padding: 0px 20px 0px 20px;
         color: v.$primary-color;
+        margin-top: 10px;
+        margin-bottom: 10px;
     }
 
     h6 {
