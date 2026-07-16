@@ -12,14 +12,18 @@ U1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
     <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js
 " integrity="sha384-
 ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 </head>
 
 <body class="m-0 p-0">
-    <div class="container-fluid">
+    <div class="container-fluid p-0 m-0">
         <header>
             <nav class="navbar navbar-expand-lg bg-body-tertiary">
-                <div class="container-fluid d-flex justify-content-center">
-                    <a class="navbar-brand" href="#"><svg id="logo" width="268" height="40" viewBox="0 0 268 40"
+                <div class="container-fluid row-cols-3">
+                    <a class="navbar-brand fw-bold fs-3 text-primary text-center" href="tp-skillhub-index.html">
+                        <i class="bi bi-code-square me-2"></i>SkillHub
+                    </a>
+                    <!-- <a class="navbar-brand" href="#"><svg id="logo" width="268" height="40" viewBox="0 0 268 40"
                             xmlns="http://www.w3.org/2000/svg" fill="none">
                             <g id="logotype">
                                 <path fill="#033CCE"
@@ -35,12 +39,14 @@ ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="a
                                 <path fill="#033CCE"
                                     d="M0.738281 0C4.29632 0.213097 7.45893 2.11968 9.33789 5H30.708C32.6244 2.11683 35.8152 0.212879 39.3994 0H40V7H0V0H0.738281Z" />
                             </g>
-                        </svg></a>
-                    <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        </svg></a> -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                         aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                    </button> -->
-                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <span class="navbar-toggler-icon"><img
+                                src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwZDZlZmQiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1tZW51LWljb24gbHVjaWRlLW1lbnUiPjxwYXRoIGQ9Ik00IDVoMTYiLz48cGF0aCBkPSJNNCAxMmgxNiIvPjxwYXRoIGQ9Ik00IDE5aDE2Ii8+PC9zdmc+"
+                                alt=""></span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
                         <ul class="navbar-nav">
                             <li class="nav-item">
                                 <a class="nav-link active" aria-current="page" href="#">Cours</a>
@@ -52,19 +58,51 @@ ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="a
                                 <a class="nav-link" href="#">Contact</a>
                             </li>
                         </ul>
+                        <div class="collapse navbar-collapse d-flex justify-content-lg-center justify-content-start order-1"
+                            id="connexion">
+                            <button type="button" class="btn btn-outline-primary align-self-center">Connexion</button>
+                        </div>
                     </div>
-                    <button type="button" class="btn btn-outline-primary">Connexion</button>
+
                 </div>
             </nav>
         </header>
-        <main class="container-fluid row-cols-1 align-items-center justify-content-center">
-            <section class="container row-cols-1 align-items-center text-center bg-light pt-2 pb-2" style="width: 100%;">
-                <h1> Maîtriser les <br> technologies de <br> demain</h1>
+        <main class="container-fluid p-0">
+            <section class="row text-center bg-light pt-2 pb-2">
+                <h1 class="fw-bold"> Maîtriser les <br> technologies de <br> demain</h1>
                 <p>Accédez à plus de 500 cours interactifs animés par des experts du secteur pour
-                    <br>booster votre carrière</p>
-                <div >
+                    <br>booster votre carrière
+                </p>
+                <div class="d-flex justify-content-center">
                     <button class="btn btn-primary" type="submit">Explorer les cours</button>
-                    <button type="button" class="btn btn-outline-secondary">En savoir plus</button>
+                    <button type="button" class="btn btn-outline-secondary ms-3">En savoir plus</button>
+                </div>
+            </section>
+            <section class="m-3 justify-content-center ">
+                <h2 class="text-center fw-bold">Pourquoi choisir SkillHub ?</h2>
+                <p class="text-center text-secondary">La plateforme conçue pour votre réussite.</p>
+                <div class="row justify-content-center">
+                    <article class="card col-2 text-center align-items-center">
+                        <img class="row w-auto p-1"
+                            src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwZDZlZmQiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS16YXAtaWNvbiBsdWNpZGUtemFwIj48cGF0aCBkPSJNNCAxNGExIDEgMCAwIDEtLjc4LTEuNjNsOS45LTEwLjJhLjUuNSAwIDAgMSAuODYuNDZsLTEuOTIgNi4wMkExIDEgMCAwIDAgMTMgMTBoN2ExIDEgMCAwIDEgLjc4IDEuNjNsLTkuOSAxMC4yYS41LjUgMCAwIDEtLjg2LS40NmwxLjkyLTYuMDJBMSAxIDAgMCAwIDExIDE0eiIvPjwvc3ZnPg=="
+                            alt="icone éclair">
+                        <h3 class="fw-bold">Apprentissage rapide</h3>
+                        <p>Des modules courts et percutants pour <br> aprendre à votre rythme.</p>
+                    </article>
+                    <article class="card col-2 text-center align-items-center mx-5">
+                        <img class="row w-auto p-1"
+                            src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwZDZlZmQiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1zaGllbGQtY2hlY2staWNvbiBsdWNpZGUtc2hpZWxkLWNoZWNrIj48cGF0aCBkPSJNMjAgMTNjMCA1LTMuNSA3LjUtNy42NiA4Ljk1YTEgMSAwIDAgMS0uNjctLjAxQzcuNSAyMC41IDQgMTggNCAxM1Y2YTEgMSAwIDAgMSAxLTFjMiAwIDQuNS0xLjIgNi4yNC0yLjcyYTEuMTcgMS4xNyAwIDAgMSAxLjUyIDBDMTQuNTEgMy44MSAxNyA1IDE5IDVhMSAxIDAgMCAxIDEgMXoiLz48cGF0aCBkPSJtOSAxMiAyIDIgNC00Ii8+PC9zdmc+"
+                            alt="icone éclair">
+                        <h3 class="fw-bold">Certifications</h3>
+                        <p>Obtenez des certificats reconnus par les lus <br>grandes entreprises.</p>
+                    </article>
+                    <article class="card col-2 text-center align-items-center">
+                        <img class="row w-auto p-1"
+                            src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwZDZlZmQiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS11c2Vycy1pY29uIGx1Y2lkZS11c2VycyI+PHBhdGggZD0iTTE2IDIxdi0yYTQgNCAwIDAgMC00LTRINmE0IDQgMCAwIDAtNCA0djIiLz48cGF0aCBkPSJNMTYgMy4xMjhhNCA0IDAgMCAxIDAgNy43NDQiLz48cGF0aCBkPSJNMjIgMjF2LTJhNCA0IDAgMCAwLTMtMy44NyIvPjxjaXJjbGUgY3g9IjkiIGN5PSI3IiByPSI0Ii8+PC9zdmc+"
+                            alt="icone éclair">
+                        <h3 class="fw-bold">Expertise</h3>
+                        <p>Des instructeurs issus du monde professionnel <br> actif.</p>
+                    </article>
                 </div>
             </section>
         </main>
