@@ -1,0 +1,7 @@
+$primary-color : purple;
+$secondary-color : lightgreen;
+
+header, footer, button {
+    background-color: $secondary-color;
+    color: $primary-color;
+}

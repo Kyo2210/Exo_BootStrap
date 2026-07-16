@@ -4,7 +4,6 @@
 #nestingTest p {
   color: purple;
 }
-
-#nestingTest:hover {
+#nestingTest :hover {
   background-color: red;
 }/*# sourceMappingURL=style.css.map */

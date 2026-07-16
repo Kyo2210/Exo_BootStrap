@@ -1,10 +1,11 @@
 #nestingTest {
     background-color: aquamarine;
+
     p {
         color: purple;
     }
-}
 
-#nestingTest:hover {
-    background-color: red;
+    :hover {
+        background-color: red;
+    }
 }
