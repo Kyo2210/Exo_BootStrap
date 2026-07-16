@@ -1,0 +1,10 @@
+#nestingTest {
+  background-color: aquamarine;
+}
+#nestingTest p {
+  color: purple;
+}
+
+#nestingTest:hover {
+  background-color: red;
+}/*# sourceMappingURL=style.css.map */
