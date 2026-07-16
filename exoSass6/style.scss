@@ -1,0 +1,11 @@
+@mixin center {
+    display: flex;
+    justify-content: center;
+}
+
+nav {
+    @include center;
+    p {
+        padding: 10px;
+    }
+}
